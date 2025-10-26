@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.light
+{
+    text-align: center;
+}
+.offbtn
+{
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: red;
+    color: white;
+}
+.onbtn
+{
+    padding: 10px 20px;
+    
+    border-radius: 8px;
+    background-color: green;
+    color: white;
+}
+.lightImg
+{
+    width: 200px;
+    height: 300px;
+    margin-top: 20px;
+}
